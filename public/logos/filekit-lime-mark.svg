@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FileKit symbol">
+<title>FileKit symbol</title>
+<path fill="#C4F041" d="M13 3h24l13 13v8H18v30h-5a6 6 0 0 1-6-6V9a6 6 0 0 1 6-6Z"/>
+<path fill="#010101" d="M37 3v9a4 4 0 0 0 4 4h9Z"/>
+<path fill="#010101" d="M24 20h21l13 13v22a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6V26a6 6 0 0 1 6-6Z"/>
+<path fill="#C4F041" d="M44 20v9a4 4 0 0 0 4 4h10Z"/>
+<path fill="#C4F041" d="M26 36h5v7l8-7h7L35 46l12 10h-7l-9-8v8h-5Z"/>
+</svg>

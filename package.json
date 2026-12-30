@@ -1,0 +1,41 @@
+{
+  "name": "filekit",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "lint": "eslint .",
+    "preview": "nuxt preview",
+    "test": "vitest run",
+    "test:browser": "node tests/image-tools.browser.mjs && node tests/pdf-tools.browser.mjs && node tests/production.browser.mjs",
+    "typecheck": "nuxt typecheck",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "jszip": "^3.10.2",
+    "lucide-vue-next": "^1.0.0",
+    "nuxt": "^4.7.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "pica": "^10.0.3",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.5"
+  }
+}

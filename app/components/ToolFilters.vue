@@ -1,0 +1,2 @@
+<script setup lang="ts">defineProps<{ items: string[]; modelValue: string }>(); const emit = defineEmits<{ 'update:modelValue': [value: string] }>()</script>
+<template><div class="filter-list" role="group" aria-label="Filter tools"><button v-for="item in items" :key="item" type="button" :class="{ active: modelValue === item }" :aria-pressed="modelValue === item" @click="emit('update:modelValue', item)">{{ item }}</button></div></template>

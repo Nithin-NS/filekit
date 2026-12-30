@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@import "@fontsource/space-grotesk/400.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/space-grotesk/700.css";
+
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+/* FileKit CSS foundation */
+
+:root {
+  --color-primary: #C4F041;
+  --color-text: #010101;
+  --color-secondary: #FA8E66;
+  --color-tertiary: #FA8E66;
+
+  --color-background: #F0F0F0;
+  --color-surface: #FFFFFF;
+
+  --color-highlight-blue: #BCE6FA;
+  --color-highlight-sage: #AAC2AA;
+  --color-highlight-lime: #E0F661;
+
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --radius: 2px;
+  --transition: 160ms ease;
+}
+
+/* Tailwind utilities */
+
+@theme inline {
+  --color-brand: var(--color-primary);
+  --color-ink: var(--color-text);
+  --color-secondary: var(--color-secondary);
+  --color-tertiary: var(--color-tertiary);
+
+  --color-canvas: var(--color-background);
+  --color-panel: var(--color-surface);
+
+  --color-sky-highlight: var(--color-highlight-blue);
+  --color-sage-highlight: var(--color-highlight-sage);
+  --color-lime-highlight: var(--color-highlight-lime);
+
+  --font-display: var(--font-heading);
+  --font-sans: var(--font-body);
+
+  --radius-ui: var(--radius);
+}
+
+/* Global defaults */
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    border-radius: var(--radius);
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
